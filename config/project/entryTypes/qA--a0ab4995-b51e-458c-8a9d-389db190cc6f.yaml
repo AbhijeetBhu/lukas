@@ -1,0 +1,70 @@
+color: null
+description: null
+fieldLayouts:
+  e38ed894-4367-4c6e-8ceb-ac28f2bc6c6a:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-05T16:23:47+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: Frage
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 1eae0e08-c44e-40ce-b49d-9a2bd29e2c71
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T16:26:02+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 03a0daf5-af0e-4914-8fd7-aa0fc5887ac9 # Rich Text
+            handle: antwort
+            includeInCards: false
+            instructions: null
+            label: Antwort
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 76944773-bc2c-4307-a278-895e2c226d58
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 2e722281-15a2-4161-9c13-8f0eea8e6e3a
+        userCondition: null
+handle: qA
+hasTitleField: true
+icon: null
+name: 'Q&A'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

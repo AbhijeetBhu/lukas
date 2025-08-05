@@ -1,0 +1,138 @@
+color: amber
+description: null
+fieldLayouts:
+  e86de6a2-422e-4e55-a950-a42749662e86:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-05T05:35:08+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: Überschrift
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 5a3f1d0d-4762-4c6d-8d3a-f035ab2fd988
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T11:39:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: c91d6a25-0ae6-4fef-b27b-f96887d0eaf5 # Telefonnummer
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 350d9f2f-2c03-4002-9c86-823048259eaf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T11:39:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: af473724-6b64-47b8-8bfe-ef0507f63f68 # Telefon-Hinweistext
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3153fc84-70ad-4a10-b754-28baa634177b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T11:39:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 9501c519-8af7-4e12-a716-12bf8a9bd165 # E-Mail-Adresse
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 37fff756-3ab1-4da8-ba7a-8f2b2540773d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T11:39:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 8565235c-4d61-45ee-a074-1895354d70b7 # E-Mail-Hinweistext
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5f9e79bd-1bd6-4c3a-9678-75fed3db678c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T11:39:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: e3b1f6cf-4d92-4c67-8434-e9c12131979c # Icon
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f7f99608-825d-4cd7-8e6a-46edf676425b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 39235c26-5a84-496b-853e-b05113de6633
+        userCondition: null
+handle: kontaktSektion
+hasTitleField: true
+icon: null
+name: Kontakt-Sektion
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

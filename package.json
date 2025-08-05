@@ -1,0 +1,23 @@
+{
+  "name": "my-craft-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --port 3000 --force",
+    "build": "vite build",
+    "preview": "vite preview",
+    "watch": "vite --port 3000 --force --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "rollup-plugin-copy": "^3.5.0",
+    "tailwindcss": "^4.1.11",
+    "vite-plugin-image-optimizer": "^2.0.2",
+    "vite-plugin-restart": "^1.0.0"
+  }
+}

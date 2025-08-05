@@ -1,0 +1,87 @@
+color: purple
+description: null
+fieldLayouts:
+  beebff9c-b20c-4212-803c-1a63c296e6ec:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-05T05:32:47+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: Titel
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: da3ea939-471e-40a6-8496-d78e38bab858
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T16:14:19+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: f79c3952-b669-4f08-a31a-d9e8119761d5 # Überschrift
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ffc7a47a-7e75-435e-b865-df86758ad3f7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T16:14:19+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 03a0daf5-af0e-4914-8fd7-aa0fc5887ac9 # Rich Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 92c74ccf-4a14-46c6-893f-72d191d1b644
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 9e07cdde-c011-4feb-8392-2aae8ef82cee
+        userCondition: null
+handle: textSektion2
+hasTitleField: true
+icon: alt
+name: 'Text Sektion 2'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

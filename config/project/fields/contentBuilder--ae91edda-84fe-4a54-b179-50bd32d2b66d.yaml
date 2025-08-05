@@ -1,0 +1,77 @@
+columnSuffix: null
+handle: contentBuilder
+instructions: null
+name: 'Content Builder'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 6edfb03b-c4ef-48b2-b124-bd0c63d832d6 # Hero Text Bild Sektion
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
+          - d8c1c1ff-c341-484e-95f8-dbb8413914d6 # Text Sektion
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
+          - 1b09f670-8c91-4c70-bd3e-f2eaf65a5ae9 # Instruction Sektion
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
+          - f21e6821-0d54-434d-b42c-e3f1c3ba8b61 # Text Sektion 2
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
+          - b9bcfca5-a58f-4fc8-9f81-bc0a213914b3 # Video-Sektion & Video-Sektion-2
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
+          - 6e0ef7a8-c64a-4d4a-beb3-e4b76ff189e6 # FAQ-Sektion
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
+          - 0540618f-001f-4937-85b1-2b363cc25f62 # Kontakt-Sektion
+        -
+          - group
+          - General
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: 50
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: cards
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

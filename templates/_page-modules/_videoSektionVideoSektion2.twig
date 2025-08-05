@@ -1,0 +1,22 @@
+<section class="py-16 text-white bg-gray-900 block-video-sektion">
+        <div class="px-4 mx-auto max-w-6xl">
+            <div class="mb-12 text-center">
+                <h2 class="mb-4 text-3xl font-bold lg:text-4xl">
+                    {{block.title }}
+                </h2>
+            </div>
+            
+            <div class="overflow-hidden relative bg-gray-800 rounded-2xl shadow-2xl">
+                {% if block.video|length %}
+                    {% set video = block.video.one() %}
+                    <video 
+                        controls
+                        class="w-full h-96 lg:h-[500px] object-cover rounded-2xl shadow-2xl">
+                        <source src="{{ video.url }}" type="{{ video.mimeType }}">
+                        Your browser does not support the video tag.
+                    </video>
+                {% endif %}
+               
+            </div>
+        </div>
+    </section>

@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  php:
+    image: craftcms/nginx:8.1
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/project
+    working_dir: /var/www/project
+    environment:
+      DB_SERVER: db
+      DB_DATABASE: craft
+      DB_USER: craft
+      DB_PASSWORD: craft
+      DB_PORT: 3306
+    depends_on:
+      - db
+    command: >
+      sh -c "
+      composer install &&
+      if [ -f package.json ]; then
+        npm install &&
+        npm run build;
+      fi &&
+      php-fpm
+      "
+db:
+  image: mysql:8.0
+  ports:
+      - "3307:3306"
+  environment:
+    MYSQL_ROOT_PASSWORD: root
+    MYSQL_DATABASE: db
+    MYSQL_USER: db
+    MYSQL_PASSWORD: db
+    
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./docker-entrypoint-initdb.d:/docker-entrypoint-initdb.d
+
+volumes:
+  db_data:

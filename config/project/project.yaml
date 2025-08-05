@@ -1,0 +1,78 @@
+dateModified: 1754412797
+email:
+  fromEmail: sandeep816@gmail.com
+  fromName: 'Craft CMS Demo'
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  assets:
+    hasUrls: true
+    name: Assets
+    settings:
+      path: '@webroot/assets'
+    type: craft\fs\Local
+    url: '@web/assets'
+  images:
+    hasUrls: true
+    name: Images
+    settings:
+      path: '@webroot/images'
+    type: craft\fs\Local
+    url: '@web/images'
+meta:
+  __names__:
+    1b09f670-8c91-4c70-bd3e-f2eaf65a5ae9: 'Instruction Sektion' # Instruction Sektion
+    2c5faa26-0d86-4530-baec-634aae4c433d: 'Public Schema' # Public Schema
+    02e000f2-19ac-437e-a9c0-8cd6d8ef6e0d: Home # Home
+    03a0daf5-af0e-4914-8fd7-aa0fc5887ac9: 'Rich Text' # Rich Text
+    5c22fe71-f12a-4e85-b10b-31e63a29f01a: Images # Images
+    6e0ef7a8-c64a-4d4a-beb3-e4b76ff189e6: FAQ-Sektion # FAQ-Sektion
+    6edfb03b-c4ef-48b2-b124-bd0c63d832d6: 'Hero Text Bild Sektion' # Hero Text Bild Sektion
+    9f2ef760-05ca-4182-91d9-2832fc306a55: Bild # Bild
+    19dcc379-0a97-46f7-a547-7b46680c0c8f: Assets # Assets
+    082ecc16-c011-4a4c-b163-b86a10768ade: Home # Home
+    91e02ef5-e6ae-4a58-bd14-c9741f63b7f7: 'Craft CMS Demo' # Craft CMS Demo
+    139c440e-85cd-45c0-9e42-757d97b39bea: ' Embedded Video' #  Embedded Video
+    0847ca4f-f9a0-4a96-b085-83e4167ea0f0: 'Fragen & Antworten' # Fragen & Antworten
+    8469e04f-f32b-436d-8759-204b86d34ca5: 'Craft CMS Demo' # Craft CMS Demo
+    9109fc55-66d6-4797-8457-d9307934307b: Video # Video
+    9501c519-8af7-4e12-a716-12bf8a9bd165: E-Mail-Adresse # E-Mail-Adresse
+    57399e02-1c37-43ef-a66f-a5b0cece0cf7: 'Short Text' # Short Text
+    0540618f-001f-4937-85b1-2b363cc25f62: Kontakt-Sektion # Kontakt-Sektion
+    8565235c-4d61-45ee-a074-1895354d70b7: E-Mail-Hinweistext # E-Mail-Hinweistext
+    a0ab4995-b51e-458c-8a9d-389db190cc6f: 'Q&A' # Q&A
+    ae91edda-84fe-4a54-b179-50bd32d2b66d: 'Content Builder' # Content Builder
+    af473724-6b64-47b8-8bfe-ef0507f63f68: Telefon-Hinweistext # Telefon-Hinweistext
+    b9bcfca5-a58f-4fc8-9f81-bc0a213914b3: 'Video-Sektion & Video-Sektion-2' # Video-Sektion & Video-Sektion-2
+    c91d6a25-0ae6-4fef-b27b-f96887d0eaf5: Telefonnummer # Telefonnummer
+    d8c1c1ff-c341-484e-95f8-dbb8413914d6: 'Text Sektion' # Text Sektion
+    de5870dd-2ff5-4beb-847e-64ff921d0d97: Beschreibung # Beschreibung
+    e3b1f6cf-4d92-4c67-8434-e9c12131979c: Icon # Icon
+    e544a3f7-fd1a-47a6-9618-de207ce70bae: Simple # Simple
+    f21e6821-0d54-434d-b42c-e3f1c3ba8b61: 'Text Sektion 2' # Text Sektion 2
+    f79c3952-b669-4f08-a31a-d9e8119761d5: Überschrift # Überschrift
+plugins:
+  ckeditor:
+    edition: standard
+    enabled: true
+    schemaVersion: 3.0.0.0
+  minify:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  vite:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+system:
+  edition: solo
+  live: true
+  name: 'Craft CMS Demo'
+  schemaVersion: 5.8.0.3
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true

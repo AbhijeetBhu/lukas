@@ -1,0 +1,26 @@
+ <section class="py-16 bg-gray-100 block-instruction-sektion">
+        <div class="px-4 mx-auto max-w-6xl">
+            <div class="mb-12 text-center">
+                <h2 class="mb-4 text-3xl font-bold text-gray-900 lg:text-4xl">
+                    {{block.title}} - {{block.shortText}}
+                </h2>
+                {{block.richText}}
+            </div>
+            
+            <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-1">
+                <!-- Instruction 1 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg transition-shadow hover:shadow-xl">
+                    {% if block.bild|length %}
+                        {% set image = block.bild.one() %}
+                        <img 
+                            src="{{ image.url }}" 
+                            alt="{{ image.title }}" 
+                            class="w-full h-96 lg:h-[500px] object-cover rounded-2xl shadow-2xl">
+                    {% endif %}
+                    
+                </div>
+
+                
+            </div>
+        </div>
+    </section>

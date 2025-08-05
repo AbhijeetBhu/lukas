@@ -1,0 +1,70 @@
+color: null
+description: null
+fieldLayouts:
+  9a0d7fa3-6318-4c2a-b751-b6be5ee46613:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-04T16:31:16+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: a8071753-577b-4cf8-8d3f-a3730f4635c3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T05:03:49+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: ae91edda-84fe-4a54-b179-50bd32d2b66d # Content Builder
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 55f95c9b-f6b3-4300-a18d-20906ba5e540
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 225a1122-cbd5-4e9d-ba23-7785b4dfe12a
+        userCondition: null
+handle: home
+hasTitleField: true
+icon: null
+name: Home
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

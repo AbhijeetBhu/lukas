@@ -1,0 +1,87 @@
+color: indigo
+description: null
+fieldLayouts:
+  3f7e68d8-afbb-44f7-87f1-b3f37d3f2697:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-05T05:34:05+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 27fa8229-70a4-4cd7-87e8-3eee0165cab4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T11:25:22+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 9109fc55-66d6-4797-8457-d9307934307b # Video
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 28b187b1-0d3c-4036-9147-5cbb71cb11de
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T11:25:22+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 139c440e-85cd-45c0-9e42-757d97b39bea #  Embedded Video
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d0362b0b-d45e-4172-931c-1e5029d186b9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 63f1b214-3d57-44f1-9735-9466ca391fa7
+        userCondition: null
+handle: videoSektionVideoSektion2
+hasTitleField: true
+icon: play
+name: 'Video-Sektion & Video-Sektion-2'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

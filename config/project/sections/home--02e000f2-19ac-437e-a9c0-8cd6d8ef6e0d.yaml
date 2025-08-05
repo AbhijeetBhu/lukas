@@ -1,0 +1,28 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 082ecc16-c011-4a4c-b163-b86a10768ade # Home
+handle: home
+maxAuthors: 1
+name: Home
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primary entry page'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  91e02ef5-e6ae-4a58-bd14-c9741f63b7f7: # Craft CMS Demo
+    enabledByDefault: true
+    hasUrls: true
+    template: home/_entry.twig
+    uriFormat: home
+type: single

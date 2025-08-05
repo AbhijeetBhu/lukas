@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html class="no-js" lang="{{ craft.app.language|slice(0,2) }}">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta charset="utf-8" />
+    <title>{% if title is defined %}{{ title }} - {% endif %}{{ siteName }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    {# CSS / JS #}
+    {{ craft.vite.script('/src/index.js', false) }}
+</head>
+<body class="min-h-screen bg-gray-50">
+    {% include "_components/header.twig" %}
+    <main class="container mx-auto px-4 py-8">
+        {% block content %}{% endblock %}
+    </main>
+    {% include "_components/footer.twig" %}
+</body>
+</html>

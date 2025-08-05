@@ -1,0 +1,6 @@
+{% if entry.contentBuilder|length %}
+    {% for block in entry.contentBuilder.all() %}
+{#        {{block.type.handle}}#}
+      {% include ('_page-modules/_'  ~ block.type.handle) %}
+    {% endfor %}
+{% endif %}

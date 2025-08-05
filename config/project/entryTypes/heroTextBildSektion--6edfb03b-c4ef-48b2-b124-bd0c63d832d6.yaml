@@ -1,0 +1,87 @@
+color: orange
+description: null
+fieldLayouts:
+  cf2220cc-e34c-4771-a683-265cc7ee09fa:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-05T04:56:55+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: Titel
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 691728d2-c22a-4fea-957b-1bb0343f0ef6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T05:04:42+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 03a0daf5-af0e-4914-8fd7-aa0fc5887ac9 # Rich Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: Text
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c4a0a89c-71b8-4f30-a349-6c093b70f3aa
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-05T05:26:53+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 9f2ef760-05ca-4182-91d9-2832fc306a55 # Bild
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 54ae7411-846b-41c8-94f1-e36329c90bc2
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: afbaa396-6a18-4eec-8289-05c5ba49e87e
+        userCondition: null
+handle: heroTextBildSektion
+hasTitleField: true
+icon: acorn
+name: 'Hero Text Bild Sektion'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
